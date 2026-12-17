@@ -1,0 +1,336 @@
+[
+{
+"words": [
+{
+"text": "Chỉ",
+"key": false,
+"t": 0.22,
+"e": 0.22
+},
+{
+"text": "còn",
+"key": false,
+"t": 0.29,
+"e": 0.361
+},
+{
+"text": "vài",
+"key": false,
+"t": 0.452,
+"e": 0.602
+},
+{
+"text": "ngày",
+"key": false,
+"t": 0.652,
+"e": 0.763
+},
+{
+"text": "nữa",
+"key": false,
+"t": 0.833,
+"e": 0.924
+},
+{
+"text": "thôi",
+"key": false,
+"t": 1.01,
+"e": 1.205
+}
+],
+"s": 0.22,
+"orig": 0,
+"sm": 0.22,
+"sent": true,
+"e": 1.355,
+"band": "top",
+"base": 140
+},
+{
+"words": [
+{
+"text": "Là",
+"key": false,
+"t": 1.375,
+"e": 1.406
+},
+{
+"text": "chúng",
+"key": false,
+"t": 1.53,
+"e": 1.606
+},
+{
+"text": "ta",
+"key": false,
+"t": 1.65,
+"e": 1.667
+},
+{
+"text": "sẽ",
+"key": false,
+"t": 1.79,
+"e": 1.79
+},
+{
+"text": "đón",
+"key": false,
+"t": 1.877,
+"e": 1.988
+}
+],
+"s": 1.375,
+"orig": 1,
+"sm": 1.375,
+"sent": false,
+"e": 2.058,
+"band": "top",
+"base": 140
+},
+{
+"words": [
+{
+"text": "Một",
+"key": false,
+"t": 2.078,
+"e": 2.189
+},
+{
+"text": "cái",
+"key": false,
+"t": 2.32,
+"e": 2.45
+},
+{
+"text": "ngày",
+"key": false,
+"t": 2.58,
+"e": 2.67
+},
+{
+"text": "rất",
+"key": false,
+"t": 2.77,
+"e": 2.831
+},
+{
+"text": "là",
+"key": false,
+"t": 2.961,
+"e": 2.972
+},
+{
+"text": "đặc",
+"key": true,
+"t": 3.062,
+"e": 3.152
+},
+{
+"text": "biệt,",
+"key": true,
+"t": 3.243,
+"e": 3.393
+}
+],
+"s": 2.078,
+"orig": 2,
+"sm": 2.078,
+"sent": false,
+"e": 3.85,
+"band": "top",
+"base": 140
+},
+{
+"words": [
+{
+"text": "Đó",
+"key": false,
+"t": 3.87,
+"e": 3.895
+},
+{
+"text": "là",
+"key": false,
+"t": 3.986,
+"e": 4.016
+},
+{
+"text": "ngày",
+"key": false,
+"t": 4.066,
+"e": 4.176
+},
+{
+"text": "gì",
+"key": false,
+"t": 4.226,
+"e": 4.277
+}
+],
+"s": 3.87,
+"orig": 3,
+"sm": 3.87,
+"sent": false,
+"e": 4.327,
+"band": "top",
+"base": 140
+},
+{
+"words": [
+{
+"text": "Mọi",
+"key": false,
+"t": 4.347,
+"e": 4.417
+},
+{
+"text": "người",
+"key": false,
+"t": 4.447,
+"e": 4.518
+},
+{
+"text": "biết",
+"key": false,
+"t": 4.568,
+"e": 4.638
+},
+{
+"text": "không?",
+"key": false,
+"t": 4.688,
+"e": 4.799
+}
+],
+"s": 4.347,
+"orig": 4,
+"sm": 4.347,
+"sent": false,
+"e": 5.299,
+"band": "top",
+"base": 140
+},
+{
+"words": [
+{
+"text": "Chị",
+"key": false,
+"t": 6.82,
+"e": 6.9
+},
+{
+"text": "hỏi",
+"key": false,
+"t": 6.94,
+"e": 7.07
+},
+{
+"text": "bạn ấy",
+"key": true,
+"t": 7.1,
+"e": 7.19
+},
+{
+"text": "nhé",
+"key": false,
+"t": 7.23,
+"e": 7.3
+}
+],
+"s": 6.82,
+"orig": -1,
+"sm": null,
+"sent": true,
+"band": "top",
+"base": 250,
+"e": 7.83
+},
+{
+"words": [
+{
+"text": "Sắp",
+"key": false,
+"t": 8.01,
+"e": 8.082
+},
+{
+"text": "tới",
+"key": false,
+"t": 8.132,
+"e": 8.223
+},
+{
+"text": "là",
+"key": false,
+"t": 8.253,
+"e": 8.304
+},
+{
+"text": "đến",
+"key": false,
+"t": 8.374,
+"e": 8.425
+},
+{
+"text": "ngày",
+"key": false,
+"t": 8.475,
+"e": 8.646
+},
+{
+"text": "gì?",
+"key": false,
+"t": 8.696,
+"e": 8.707
+}
+],
+"s": 8.01,
+"orig": 5,
+"sm": 8.01,
+"sent": true,
+"e": 9.296,
+"band": "top",
+"base": 250
+},
+{
+"words": [
+{
+"text": "Ngày",
+"key": false,
+"t": 12.226,
+"e": 12.399
+},
+{
+"text": "Giáng",
+"key": true,
+"t": 12.51,
+"e": 12.601
+},
+{
+"text": "sinh",
+"key": true,
+"t": 12.68,
+"e": 12.783
+},
+{
+"text": "chị",
+"key": false,
+"t": 12.834,
+"e": 12.885
+},
+{
+"text": "ạ.",
+"key": false,
+"t": 13.016,
+"e": 13.016
+}
+],
+"s": 12.226,
+"orig": 6,
+"sm": 12.226,
+"sent": true,
+"e": 13.56,
+"band": "top",
+"base": 250
+}
+]
