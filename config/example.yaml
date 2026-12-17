@@ -1,0 +1,60 @@
+# Example project config for manachi-vertical-edit. Paths are relative to this file
+# (or absolute). Prefix "skill:" = relative to the skill folder.
+video: {width: 1080, height: 1920, fps: 30}
+
+captions:
+  font: "skill:assets/fonts/Nunito-VariableFont_wght.ttf"
+  font_weight: 900
+  size: 72            # px at 1080 wide; shrinks automatically down to min_size if a line is too wide
+  min_size: 50
+  max_width: 930
+  white: [255, 255, 255]
+  yellow: [242, 179, 61]   # keyword accent
+  outline: [11, 12, 18]
+  lead_s: 0.03        # words start drawing at word start - lead_s; never more than 0.03
+  slide_px: 36
+  fade_s: 0.20
+  hold_after_last_word_s: 0.5
+  gap_before_next_s: 0.02
+  # base = caption baseline in px from the top of the 1920 frame.
+  # top band: above heads / on blank wall (about 140-330). bottom band: on the table (about 1570-1785),
+  # above the TikTok/Reels UI. Never mid-frame over faces, bodies or the product.
+  default_band: top
+  default_base: 330
+  bands:              # per-range overrides, chosen by looking at frames
+    - {start: 0.0, end: 5.0, band: top, base: 250}
+    - {start: 20.0, end: 24.0, band: bottom, base: 1700}
+  hold: []            # [[start, end], ...] titles the owner already inserted: captions end before / start after
+
+framing:
+  max_piece_s: 5.0
+  split_above_s: 5.6
+  target_piece_s: 4.8
+  transition_s: 0.22
+  cuts: []            # optional manual cut list (otherwise use work/cuts.json from analyze.py)
+  hold: []            # [[start, end], ...] owner-inserted titles: keep 1.0x, no zoom
+  speakers: []        # [[0.0, "A"], [12.0, "B"], [43.0, null], ...] who is talking from that time
+  speaker_side: {A: L, B: R}
+  speaker_side_ranges: []   # e.g. [{start: 0, end: 25.4, side: {A: R, B: L}}] if people swap sides
+
+audio:
+  music: null         # path to the background music file you supply (not bundled). null = no music
+  music_under_speech_db: -8.0
+  music_pause_lift_db: 3.5
+  music_fade_in_s: 2.0
+  music_fade_out_s: 3.0
+  loop_crossfade_s: 3.0
+  hook_sounds: []     # [] = bundled assets/sfx/sfx_whoosh.wav (+ soft sfx_pop.wav); or list [whoosh, pop]
+  hook_pop: true
+  hook_under_speech_db: 13.0
+  hook_min_gap_s: 1.0
+  transition_sounds: [swish, ting, sparkle]   # cycled over cuts; never the same sound twice in a row
+  transitions: []     # optional explicit list: [{t: 12.3, sound: ting}, ...]
+  transition_under_speech_db: 16.0
+  target_lufs: -11.0
+  limiter_ceiling_db: -2.6
+
+export:
+  max_size_mb: 95.0
+  audio_kbps: 192
+  preset: slow

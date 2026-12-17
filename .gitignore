@@ -1,0 +1,30 @@
+# media and outputs
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.onnx
+
+# keep bundled synthesized SFX
+!assets/sfx/*.wav
+
+work/
+final/
+qa/
+sep/
+source*
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
